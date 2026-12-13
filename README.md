@@ -254,7 +254,6 @@ This project is currently in active development as part of PBL II.
 ## Author
 
 **Joseph Atem Deng Aruei**
-Student ID: 244107020242
 D-4 Informatics Engineering — State Polytechnic of Malang (Polinema)
 March 2026
 
